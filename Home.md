@@ -1,1 +1,1 @@
-Welcome to the MyCelsius wiki!
+This wiki is currently a Work-In-Progress.
