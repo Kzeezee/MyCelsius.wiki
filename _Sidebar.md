@@ -1,7 +1,7 @@
 ## Installation
 
-1. Introduction & need-to-know
-2. Setup guide
+1. Introduction & Need-to-know
+2. Setup Guide
 
 ## Starter Guide
 
